@@ -60,6 +60,7 @@
 * [时间序列特征提取库tsfresh](https://github.com/blue-yonder/tsfresh)
 * [Yahoo EGADS : A Java package to automatically detect anomalies in large scale time-series data](https://github.com/yahoo/egads)
 * [Awesome Time Series Analysis and Data Mining](https://github.com/youngdou/awesome-time-series-analysis)
+* [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agent wallets on Solana. Verify autonomous agent identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Paper
 * [Survey on Models and Techniques for Root-Cause Analysis](https://arxiv.org/pdf/1701.08546.pdf)
